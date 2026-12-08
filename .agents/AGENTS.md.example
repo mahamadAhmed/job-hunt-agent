@@ -1,0 +1,72 @@
+# Candidate Profile & Application Rules
+PROFILE_STATUS: UNCONFIGURED
+
+> The agent copies this file to `.agents/AGENTS.md` during onboarding and fills it from your CV and answers. `.agents/AGENTS.md` is gitignored, so your data stays on your computer.
+
+## Names
+- **Name on CV and cover letter:** [Preferred Name]
+- **Legal / passport name for official form fields (if different):** [Legal Name]
+
+## Contact
+- **Personal email:** [your.email@gmail.com]
+- **University email:** [your.name@uni-xxx.de] (forwarded to the connected inbox: yes/no)
+- **Email rule:** Full-time jobs → [personal email]. Werkstudent / internship → [university email].
+- **Phone:** [+49 ...]
+- **City for CV:** [City, Germany]
+- **GitHub / LinkedIn / Portfolio:** [urls]
+
+## Education
+- **Current:** [M.Sc. ..., University, MM.YYYY - present]
+- **Previous:** [B.Sc. ..., University, MM.YYYY - MM.YYYY]
+
+## Languages
+- **Native:** [...]
+- **English:** [C1]
+- **German:** [A2] (be honest; it decides which jobs are filtered out)
+
+## Work Status & Preferences
+- **Residence permit:** [e.g. student permit §16b AufenthG; can switch to a work permit: yes/no]
+- **Role types:** [Werkstudent / Internship / Junior / Full-time / Minijob]
+- **Fields:** [Backend, Full-Stack, AI/ML, Data, ...]
+- **Cities:** [...] · **Remote/hybrid:** [yes] · **Relocation:** [yes/no]
+- **Stacks to avoid:** [...]
+
+## Standard Form Answers (used in every application, so answers stay consistent)
+- **Earliest start date:** [DD.MM.YYYY / immediately]
+- **Hours per week (Werkstudent):** [up to 20 in semester, full-time in breaks]
+- **Salary expectation:** Full-time [EUR xx,000 gross/year] · Werkstudent [EUR xx/hour] · Internship [EUR x,xxx/month]
+- **Notice period:** [none]
+- **Work authorization wording:** [e.g. "I hold a German residence permit for study purposes and may work as a working student; for full-time roles I can switch to a work permit."]
+- **Visa sponsorship needed:** [answer as the user decides]
+- **How did you hear about us:** [LinkedIn / company website / Arbeitsagentur]
+- **Address fields (forms only, never on CV):** [street, house no., postcode, city]
+- **Date of birth (forms only, if required):** [DD.MM.YYYY]
+- **Gender / diversity questions:** [user answers / prefer not to say]
+
+## Verified Work Experience (never invent numbers)
+- **[Company] (`MM.YYYY - MM.YYYY`), [Role] ([full-time/part-time], [on-site/hybrid/remote], [country]):**
+  - [Verified achievement with real numbers]
+
+## Verified Projects (from the code)
+- **[Project]** ([repo / live link]): [real stack, verified counts, real outcome]
+
+## Verified Technical Skills (whitelist; use nothing else)
+- **Languages:** [...]
+- **Frameworks:** [...]
+- **Databases & Tools:** [...]
+- **AI / ML:** [...]
+
+## Documents ready in `documents/`
+- [ ] Residence permit + Zusatzblatt (all pages)
+- [ ] Enrollment certificate (Immatrikulationsbescheinigung)
+- [ ] Transcripts
+- [ ] Degree certificates
+- [ ] Language certificates
+- [ ] Reference letters
+
+## Document Rules
+1. CV and cover letter: exactly 1 A4 page each (~9.5–11 pt).
+2. Tech CV: no photo, no signature, never the target company name.
+3. Cover letter: signature image, left-aligned, ~170–220 words, no clichés, no em dashes.
+4. Every application folder: `jobs_apply/<Company>/<Role>/` with `job_description.txt`, `cv.html/.pdf`, `cover_letter.html/.pdf`, `application_answers.md`.
+5. `audit_cv.py --min-score 90` must pass before documents are shown.

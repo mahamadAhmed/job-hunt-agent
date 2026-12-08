@@ -1,0 +1,24 @@
+{
+  "_comment": "Example only. Onboarding writes .agents/scout_profile.json (gitignored) from YOUR CV. Weights: 8-10 = core skill, 5-7 = strong, 2-4 = nice to have.",
+  "stack_keywords": {
+    "python": 8,
+    "typescript": 7,
+    "react": 7,
+    "node.js": 5,
+    "postgresql": 5,
+    "sql": 3,
+    "docker": 4,
+    "rest api": 4,
+    "llm": 6,
+    "backend": 5,
+    "full-stack": 6,
+    "software engineer": 4
+  },
+  "avoid_stack": ["abap", "salesforce"],
+  "preferred_locations": ["Munich", "München", "Berlin"],
+  "open_to_remote": true,
+  "german_level": "A2",
+  "role_types": ["werkstudent", "internship", "junior", "full-time"],
+  "jobspy_location": "Germany",
+  "jobspy_queries": ["Working Student Software Engineer", "Junior Software Engineer", "Software Engineering Intern"]
+}

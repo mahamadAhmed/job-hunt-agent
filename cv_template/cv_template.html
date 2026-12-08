@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name - Software Engineer CV</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 9mm 13mm 9mm 13mm;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+      font-size: 9.5pt;
+      line-height: 1.38;
+      color: #1f2937;
+      background: #ffffff;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      font-variant-ligatures: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 184mm;
+      margin: 0 auto;
+    }
+
+    .header {
+      text-align: left;
+      padding-bottom: 7px;
+      margin-bottom: 9px;
+      border-bottom: 1.8px solid #1e3a5f;
+    }
+
+    .header h1 {
+      font-size: 19pt;
+      font-weight: 700;
+      color: #111827;
+      letter-spacing: 0.3px;
+      margin-bottom: 1px;
+    }
+
+    .header-title {
+      font-size: 10pt;
+      font-weight: 600;
+      color: #1e3a5f;
+      margin-bottom: 5px;
+    }
+
+    .contact-line {
+      font-size: 8.6pt;
+      color: #374151;
+      line-height: 1.45;
+    }
+
+    .contact-line a {
+      color: #1e3a5f;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-line a:hover {
+      text-decoration: underline;
+    }
+
+    .sep {
+      color: #9ca3af;
+      margin: 0 5px;
+    }
+
+    .section {
+      margin-bottom: 8.5px;
+    }
+
+    .section-title {
+      font-size: 10pt;
+      font-weight: 700;
+      color: #1e3a5f;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 2px;
+      margin-bottom: 5px;
+    }
+
+    .summary-text {
+      font-size: 9.3pt;
+      color: #374151;
+      line-height: 1.42;
+      text-align: left;
+    }
+
+    .entry {
+      margin-bottom: 6px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .entry-title {
+      font-size: 9.6pt;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .entry-date {
+      font-size: 8.6pt;
+      font-weight: 600;
+      color: #4b5563;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .entry-sub {
+      font-size: 9pt;
+      color: #1e3a5f;
+      font-weight: 600;
+      margin-top: 1px;
+    }
+
+    .entry-meta {
+      font-size: 8.5pt;
+      color: #6b7280;
+      font-weight: 400;
+    }
+
+    ul.bullets {
+      margin: 2.5px 0 0 15px;
+      list-style-type: disc;
+    }
+
+    ul.bullets li {
+      font-size: 9pt;
+      color: #374151;
+      line-height: 1.38;
+      margin-bottom: 2px;
+      text-align: left;
+    }
+
+    .project-links {
+      font-size: 8.4pt;
+      font-weight: 600;
+      color: #1e3a5f;
+      margin-left: 5px;
+    }
+
+    .project-links a {
+      color: #1e3a5f;
+      text-decoration: none;
+    }
+
+    .project-links a:hover {
+      text-decoration: underline;
+    }
+
+    .skills-list {
+      width: 100%;
+    }
+
+    .skill-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      padding: 2.2px 0;
+      font-size: 9pt;
+      line-height: 1.38;
+      border-bottom: 0.75px solid #f1f5f9;
+    }
+
+    .skill-row:last-child {
+      border-bottom: none;
+    }
+
+    .skill-label {
+      width: 128px;
+      flex-shrink: 0;
+      font-weight: 700;
+      color: #1e3a5f;
+    }
+
+    .skill-items {
+      flex: 1;
+      color: #374151;
+    }
+
+    @media print {
+      body {
+        width: 210mm;
+        height: 297mm;
+      }
+      .section, .entry {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+      <h1>Your Name</h1>
+      <div class="header-title">Software Engineer</div>
+      <div class="contact-line">
+        <strong>Location:</strong> City, Germany
+        <span class="sep">|</span>
+        <a href="mailto:your.email@university.de">your.email@university.de</a>
+        <span class="sep">|</span>
+        +49 170 0000 000<br />
+        <a href="https://your-portfolio.example.com" target="_blank">Portfolio</a>
+        <span class="sep">|</span>
+        <a href="https://github.com/your-username" target="_blank">GitHub</a>
+        <span class="sep">|</span>
+        <a href="https://www.linkedin.com/in/your-profile" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+
+    <section class="section">
+      <h2 class="section-title">Summary</h2>
+      <p class="summary-text">
+        M.Sc. Computer Science student with hands-on software engineering experience building full-stack web applications, REST APIs, and automated test suites. Comfortable owning features end-to-end from relational database design to CI/CD deployment.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Work Experience</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Software Engineer <span class="entry-meta">(Full-Time · Country)</span></div>
+          <div class="entry-date">01.2024 - 03.2026</div>
+        </div>
+        <div class="entry-sub">Example Tech GmbH</div>
+        <ul class="bullets">
+          <li>Built and maintained backend REST APIs and frontend dashboards using TypeScript, React, and PostgreSQL.</li>
+          <li>Implemented role-based access control, automated integration tests, and GitHub Actions CI workflows.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Software Engineering Intern <span class="entry-meta">(Full-Time · Country)</span></div>
+          <div class="entry-date">06.2023 - 09.2023</div>
+        </div>
+        <div class="entry-sub">Sample Systems AG</div>
+        <ul class="bullets">
+          <li>Developed Python data-processing scripts and internal reporting endpoints for operational workflows.</li>
+          <li>Collaborated in agile sprints with code reviews and unit test coverage checks.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Education</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">M.Sc. Computer Science / AI Engineering</div>
+          <div class="entry-date">04.2026 - Present</div>
+        </div>
+        <div class="entry-sub">University in Germany</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">B.Sc. Computer Science</div>
+          <div class="entry-date">10.2020 - 05.2024</div>
+        </div>
+        <div class="entry-sub">Your Bachelor University</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">
+            Project One – Web Application
+            <span class="project-links">[<a href="https://github.com/your-username/project-one" target="_blank">GitHub</a>]</span>
+          </div>
+        </div>
+        <ul class="bullets">
+          <li>Built a full-stack application with TypeScript, React, Node.js, and PostgreSQL with automated tests.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">
+            Project Two – Python Automation / ML Tool
+            <span class="project-links">[<a href="https://github.com/your-username/project-two" target="_blank">GitHub</a>]</span>
+          </div>
+        </div>
+        <ul class="bullets">
+          <li>Designed a modular Python CLI and data pipeline containerized with Docker and verified with pytest.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Technical Skills &amp; Languages</h2>
+      <div class="skills-list">
+        <div class="skill-row">
+          <div class="skill-label">Languages</div>
+          <div class="skill-items">TypeScript, JavaScript, Python, SQL</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">Frameworks &amp; Web</div>
+          <div class="skill-items">React, Node.js, REST APIs, HTML, CSS</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">Databases &amp; Tools</div>
+          <div class="skill-items">PostgreSQL, Git, GitHub Actions (CI/CD), Docker, Linux</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">Spoken Languages</div>
+          <div class="skill-items">English (Fluent / C1), German (A1 / Learning)</div>
+        </div>
+      </div>
+    </section>
+
+    <p style="margin-top: 10px; font-size: 7.8pt; color: #6b7280; text-align: center; border-top: 1px dashed #cbd5e1; padding-top: 5px;">
+      This is a sample CV template. Replace all placeholder details with your own verified information during onboarding (and remove this notice before applying).
+    </p>
+
+  </div>
+</body>
+</html>

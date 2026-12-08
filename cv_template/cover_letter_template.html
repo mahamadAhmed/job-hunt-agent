@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cover Letter - Your Name</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 14mm 18mm 14mm 18mm;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+      font-size: 10.2pt;
+      line-height: 1.5;
+      color: #1f2937;
+      background: #ffffff;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      font-variant-ligatures: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 174mm;
+      margin: 0 auto;
+    }
+
+    .header {
+      padding-bottom: 10px;
+      margin-bottom: 18px;
+      border-bottom: 1.8px solid #1e3a5f;
+    }
+
+    .header h1 {
+      font-size: 19pt;
+      font-weight: 700;
+      color: #111827;
+      letter-spacing: 0.3px;
+      margin-bottom: 2px;
+    }
+
+    .header-title {
+      font-size: 10.2pt;
+      font-weight: 600;
+      color: #1e3a5f;
+      margin-bottom: 6px;
+    }
+
+    .contact-line {
+      font-size: 8.8pt;
+      color: #374151;
+      line-height: 1.45;
+    }
+
+    .contact-line a {
+      color: #1e3a5f;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .sep {
+      color: #9ca3af;
+      margin: 0 5px;
+    }
+
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 18px;
+      font-size: 9.8pt;
+      color: #374151;
+    }
+
+    .recipient {
+      line-height: 1.45;
+    }
+
+    .date {
+      color: #4b5563;
+      white-space: nowrap;
+    }
+
+    .subject {
+      font-size: 10.8pt;
+      font-weight: 700;
+      color: #1e3a5f;
+      margin-bottom: 14px;
+    }
+
+    .salutation {
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .body p {
+      margin-bottom: 11px;
+      text-align: left;
+    }
+
+    .closing {
+      margin-top: 18px;
+    }
+
+    .signature-block {
+      margin-top: 6px;
+    }
+
+    .signature-img {
+      display: block;
+      height: 44px;
+      width: auto;
+      margin: 4px 0 4px 0;
+    }
+
+    .signer-name {
+      font-weight: 700;
+      color: #111827;
+    }
+
+    @media print {
+      body {
+        width: 210mm;
+        height: 297mm;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Your Name</h1>
+      <div class="header-title">Software Engineer</div>
+      <div class="contact-line">
+        <strong>Location:</strong> City, Germany
+        <span class="sep">|</span>
+        <a href="mailto:your.email@university.de">your.email@university.de</a>
+        <span class="sep">|</span>
+        +49 170 0000 000<br />
+        <a href="https://your-portfolio.example.com" target="_blank">Portfolio</a>
+        <span class="sep">|</span>
+        <a href="https://github.com/your-username" target="_blank">GitHub</a>
+        <span class="sep">|</span>
+        <a href="https://www.linkedin.com/in/your-profile" target="_blank">LinkedIn</a>
+      </div>
+    </header>
+
+    <div class="meta-row">
+      <div class="recipient">
+        <strong>Hiring Team</strong><br />
+        [Target Company Name]<br />
+        Germany
+      </div>
+      <div class="date" id="letter-date">Germany, DD.MM.YYYY</div>
+    </div>
+
+    <div class="subject">Application for [Target Role Title]</div>
+
+    <p class="salutation">Dear Hiring Team,</p>
+
+    <div class="body">
+      <p>
+        Explain in 2-3 direct sentences what engineering problem in [Target Company Name]'s job description caught your attention and how your current studies or recent work relate to it.
+      </p>
+      <p>
+        Describe one concrete project or work experience from your verified background: what the problem was, what you built, and what verified outcome or test coverage resulted from it.
+      </p>
+      <p>
+        Add a second brief example if relevant, and state clearly what you can contribute from day one as well as what you are ready to learn in their stack.
+      </p>
+      <p>
+        I am available to start immediately and would welcome the chance to discuss how my experience fits your team.
+      </p>
+    </div>
+
+    <div class="closing">
+      <p>Kind regards,</p>
+      <div class="signature-block">
+        <img class="signature-img" src="signature_placeholder.png" alt="Signature" />
+        <div class="signer-name">Your Name</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const d = new Date();
+    const dd = String(d.getDate()).padStart(2, '0');
+    const mm = String(d.getMonth() + 1).padStart(2, '0');
+    const yyyy = d.getFullYear();
+    document.getElementById('letter-date').textContent = `Germany, ${dd}.${mm}.${yyyy}`;
+  </script>
+</body>
+</html>
