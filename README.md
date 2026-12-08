@@ -106,6 +106,7 @@ job-hunt-agent/
 - **Already have a CV design you like?** Share it during onboarding; the agent keeps the look but makes it ATS-safe.
 - **Need a Minijob too?** Say "build my non-tech CV"; you get a German Lebenslauf.
 - **Something not working?** Ask the agent to run `python setup/check_setup.py` and fix what it reports.
+- **Get updates:** run `git pull` in the folder. Your private files (profile, CVs, tracker, documents) are gitignored, so they are not touched.
 
 <details>
 <summary>Manual commands (optional)</summary>
