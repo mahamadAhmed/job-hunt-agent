@@ -31,6 +31,7 @@ save the plain-text bodies one after another to `job_alerts.txt`, then add `--al
 - Bundesagentur für Arbeit: `GET https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v6/jobs?was=<query>&wo=<city>&angebotsart=1&veroeffentlichtseit=21` with header `X-API-Key: jobboerse-jobsuche` (`angebotsart=1` jobs, `4` internships; Werkstudent: put it in `was`).
 - LinkedIn public guest pages (no login): `https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=<q>&location=Germany&f_TPR=r604800&start=0`, then `.../jobs-guest/jobs/api/jobPosting/<id>` for the full text. Go slowly; stop if blocked.
 - An Indeed connector, if one is installed.
+- An Apify connector, if one is installed (optional): job-board scraper Actors (LinkedIn, Indeed, StepStone) for wider searches. Runs use the user's Apify credit, so tell the user which Actor and roughly how many results before running it, and keep runs small. The free plan's credit renews every month.
 
 ## 2. Filter (read the full description, not just the title)
 Drop a posting if any is true, and keep the reason:

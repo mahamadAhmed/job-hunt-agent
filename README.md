@@ -18,6 +18,7 @@ Everything personal (profile, CVs, tracker, documents) stays on your computer an
 - **Google Chrome** (or Microsoft Edge).
 - For email features: connect your **Gmail** to the agent (Claude: Settings → Connectors → Gmail). If you apply with a university email, turn on forwarding (*Weiterleitung*) from your university mailbox to that Gmail.
 - For form filling: the agent's browser extension (Claude: **Claude in Chrome**), logged into your normal Chrome.
+- Optional, for wider job searches: an **[Apify](https://apify.com)** account connected to the agent (Claude: Settings → Connectors → Apify). The free plan includes a small monthly credit that renews each month; job search works without it.
 
 You do **not** need to install Python or Node.js yourself; the agent checks and installs them on the first run.
 
